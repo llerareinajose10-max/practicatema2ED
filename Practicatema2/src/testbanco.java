@@ -1,5 +1,13 @@
-
+/**
+ * Clase principal para probar clientes, cuentas y operaciones bancarias.
+ * @author José Reina Llera
+ */
 public class testbanco
+/**
+ * Método principal que ejecuta la simulación de operaciones entre cuentas.
+ * @param args Argumentos de ejecución.
+ */
+
 {public static void main(String[] args) {
 	/* Antonio y Beatriz se hacen clientes del banco */
 	cliente antonio = new cliente("123456789Z", "Antonio Alonso", "Av. Pueblo Saharaui, s/n");
@@ -15,6 +23,11 @@ public class testbanco
 	/* Beatriz transfiere 50€ a Antonio */
 	cuentaBeatriz.setSaldo(cuentaBeatriz.getSaldo() - 50);
 	cuentaAntonio.setSaldo(cuentaAntonio.getSaldo() + 50);
+	/**
+     * Muestra por consola el saldo actual de las cuentas de Antonio y Beatriz.
+     * @param cuentaAntonio Cuenta bancaria de Antonio.
+     * @param cuentaBeatriz Cuenta bancaria de Beatriz.
+     */
 
 	mostrarSaldo(cuentaAntonio, cuentaBeatriz);
 

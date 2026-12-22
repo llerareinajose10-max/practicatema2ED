@@ -1,4 +1,7 @@
-
+/**
+ * Representa una cuenta bancaria asociada a un cliente titular con un número y un saldo.
+ * @author José Reina Llera
+ */
 public class cuenta
 {
 private int numeroCuenta;
