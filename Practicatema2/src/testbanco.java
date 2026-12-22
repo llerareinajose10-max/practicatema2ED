@@ -10,16 +10,13 @@ public class testbanco
 	cuenta cuentaBeatriz = new cuenta(62342, 100, beatriz);
 
 	/* Antonio y Beatriz consultan el saldo */
-	System.out.println("La cuenta de " + cuentaAntonio.getTitular().getNombre() + " tiene " + cuentaAntonio.getSaldo() + " euros.");
-	System.out.println("La cuenta de " + cuentaBeatriz.getTitular().getNombre() + " tiene " + cuentaBeatriz.getSaldo() + " euros.");
+	mostrarSaldo(cuentaAntonio, cuentaBeatriz);
 
 	/* Beatriz transfiere 50€ a Antonio */
 	cuentaBeatriz.setSaldo(cuentaBeatriz.getSaldo() - 50);
 	cuentaAntonio.setSaldo(cuentaAntonio.getSaldo() + 50);
 
-	/* Antonio y Beatriz vuelven a consultar su saldo para comprobar que todo ha ido bien */
-	System.out.println("La cuenta de " + cuentaAntonio.getTitular().getNombre() + " tiene " + cuentaAntonio.getSaldo() + " euros.");
-	System.out.println("La cuenta de " + cuentaBeatriz.getTitular().getNombre() + " tiene " + cuentaBeatriz.getSaldo() + " euros.");
+	mostrarSaldo(cuentaAntonio, cuentaBeatriz);
 
 	/* Antonio gana 100€ en una rifa y lo ingresa en su cuenta */
 	cuentaAntonio.setSaldo(cuentaAntonio.getSaldo() + 100);
@@ -27,16 +24,19 @@ public class testbanco
 	/* Beatriz tiene que pagar 30€ a hacienda y retira el dinero */
 	cuentaBeatriz.setSaldo(cuentaBeatriz.getSaldo() - 30);
 
-	/* Antonio y Beatriz consultan de nuevo el saldo de su cuenta */
-	System.out.println("La cuenta de " + cuentaAntonio.getTitular().getNombre() + " tiene " + cuentaAntonio.getSaldo() + " euros.");
-	System.out.println("La cuenta de " + cuentaBeatriz.getTitular().getNombre() + " tiene " + cuentaBeatriz.getSaldo() + " euros.");
+	mostrarSaldo(cuentaAntonio, cuentaBeatriz);
 
 	/* Antonio transfiere 50€ a Beatriz y vuelven a consultar el saldo de su cuenta */
 	cuentaAntonio.setSaldo(cuentaAntonio.getSaldo() - 50);
 	cuentaBeatriz.setSaldo(cuentaBeatriz.getSaldo() + 50);
 
+	mostrarSaldo(cuentaAntonio, cuentaBeatriz);
+
+}
+
+private static void mostrarSaldo(cuenta cuentaAntonio, cuenta cuentaBeatriz)
+{
 	System.out.println("La cuenta de " + cuentaAntonio.getTitular().getNombre() + " tiene " + cuentaAntonio.getSaldo() + " euros.");
 	System.out.println("La cuenta de " + cuentaBeatriz.getTitular().getNombre() + " tiene " + cuentaBeatriz.getSaldo() + " euros.");
-
 }
 }
